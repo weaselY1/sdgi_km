@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",  // This makes your project root the base URL
+    "paths": {
+      "~/*": ["./*"]  // This makes "~" point to your project root
+    }
+  }
+}
